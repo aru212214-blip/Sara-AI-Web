@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426">
+  <title>Sara AI - आपकी वॉइस असिस्टेंट</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">
+        <img src="avatar.png" alt="Sara AI Avatar" class="brand-avatar">
+        <div><h1>Sara AI</h1><p>आपकी हिंदी वॉइस असिस्टेंट</p></div>
+      </div>
+      <span class="online-dot" title="App ready"></span>
+    </header>
+
+    <section class="hero">
+      <img src="avatar.png" alt="Sara" class="hero-avatar" id="avatar">
+      <h2>नमस्ते! मैं सारा हूँ ❤️</h2>
+      <p id="status" role="status">शुरू करने के लिए माइक बटन दबाएँ।</p>
+      <div class="voice-bars" id="voiceBars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    </section>
+
+    <section class="chat" id="chat" aria-live="polite">
+      <div class="message sara"><b>Sara</b><p>जी, बताइए। मैं आपकी बात सुन रही हूँ।</p></div>
+    </section>
+
+    <section class="controls">
+      <button id="listenBtn" class="mic-button" type="button" aria-label="माइक चालू करें">🎙️</button>
+      <p id="micLabel">माइक शुरू करें</p>
+      <div class="text-entry">
+        <input id="messageInput" type="text" placeholder="यहाँ अपना संदेश लिखें..." autocomplete="off">
+        <button id="sendBtn" type="button">भेजें</button>
+      </div>
+      <button id="stopBtn" class="stop-button" type="button">सुनना बंद करें</button>
+    </section>
+
+    <footer>माइक इस्तेमाल करने के लिए अनुमति दें। पहली बार आवाज़ चलाने के लिए बटन दबाना पड़ सकता है।</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
